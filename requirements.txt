@@ -1,0 +1,7 @@
+﻿fastapi
+uvicorn
+pytrends
+google-api-python-client
+praw
+openai
+python-dotenv

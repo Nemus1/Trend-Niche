@@ -1,0 +1,17 @@
+﻿from fastapi import FastAPI
+from app.routers import trends
+
+
+app = FastAPI(
+    title="Trend & Niche Discovery Service",
+    version="0.1.0",
+    description="MVP for trend discovery and topic summarization"
+)
+
+
+app.include_router(trends.router)
+
+
+@app.get("/")
+def root():
+    return {"message": "Trend & Niche Discovery Service is running"}

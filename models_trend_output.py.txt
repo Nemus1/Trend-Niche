@@ -1,0 +1,9 @@
+﻿from pydantic import BaseModel
+from typing import List, Dict
+
+
+class TrendOutput(BaseModel):
+    niche: str
+    topics: List[str]
+    pillars: Dict[str, List[str]]
+    suggested_formats: List[str]
