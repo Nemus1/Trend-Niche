@@ -1,0 +1,14 @@
+{
+	"folders": [
+		{
+			"path": ".."
+		},
+		{
+			"path": "topic_suggestions"
+		},
+		{
+			"path": "../../../Sparkflow"
+		}
+	],
+	"settings": {}
+}
